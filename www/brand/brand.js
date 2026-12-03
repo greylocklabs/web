@@ -66,7 +66,7 @@
     return button;
   }
 
-  // A copy button on each code block, which copies its text.
+  // copy button on each code block
   function addCopy(pre) {
     if (!navigator.clipboard || pre.parentNode.classList.contains("code"))
       return;
@@ -82,7 +82,7 @@
           }, 1200);
         });
     });
-    // In a wrapper, so the button stays put while a long line scrolls.
+
     const wrap = el("div", "code");
     pre.replaceWith(wrap);
     wrap.append(pre, button);
@@ -91,7 +91,18 @@
     .querySelectorAll(".installs pre:not(.slack):not(.fetched)")
     .forEach(addCopy);
 
-  // Long snippets load from the themes repository, so the page never holds a stale copy.
+  const search = document.querySelector(".search");
+  search.hidden = false;
+  search.addEventListener("input", function () {
+    const query = search.value.trim().toLowerCase();
+    document.querySelectorAll(".installs details").forEach(function (d) {
+      d.hidden = !d
+        .querySelector("summary")
+        .textContent.toLowerCase()
+        .includes(query);
+    });
+  });
+
   document.querySelectorAll("pre.fetched").forEach(function (pre) {
     fetch(pre.dataset.src)
       .then(function (response) {
