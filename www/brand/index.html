@@ -228,6 +228,79 @@ curl -fsSLo ~/.claude/themes/callie-light.json https://raw.githubusercontent.com
 </details>
 
 <details>
+  <summary>k9s</summary>
+  <pre><code>mkdir -p ~/.config/k9s/skins
+curl -fsSLo ~/.config/k9s/skins/callie.yaml https://raw.githubusercontent.com/greylocklabs/themes/main/ports/k9s/callie.yaml
+curl -fsSLo ~/.config/k9s/skins/callie-light.yaml https://raw.githubusercontent.com/greylocklabs/themes/main/ports/k9s/callie-light.yaml</code></pre>
+  <p>Then set <code>skin: callie</code> under <code>k9s.ui</code> in
+    <code>~/.config/k9s/config.yaml</code>. It keeps the terminal's background.</p>
+</details>
+
+<details>
+  <summary>yazi</summary>
+  <pre><code>for f in callie callie-light; do
+  mkdir -p ~/.config/yazi/flavors/$f.yazi
+  for g in flavor.toml tmtheme.xml; do
+    curl -fsSLo ~/.config/yazi/flavors/$f.yazi/$g https://raw.githubusercontent.com/greylocklabs/themes/main/ports/yazi/$f.yazi/$g
+  done
+done</code></pre>
+  <p>Then add this to <code>~/.config/yazi/theme.toml</code>, to follow the terminal's light or
+    dark mode. Code previews come in Callie too.</p>
+  <pre><code>[flavor]
+dark = "callie"
+light = "callie-light"</code></pre>
+</details>
+
+<details>
+  <summary>fish</summary>
+  <pre><code>mkdir -p ~/.config/fish/themes
+curl -fsSLo ~/.config/fish/themes/callie.theme https://raw.githubusercontent.com/greylocklabs/themes/main/ports/fish/callie.theme</code></pre>
+  <p>Then add <code>fish_config theme choose callie</code> to <code>config.fish</code>. One file
+    holds both variants, and fish 4.3 or newer follows the terminal.</p>
+</details>
+
+<details>
+  <summary>cliamp</summary>
+  <pre><code>mkdir -p ~/.config/cliamp/themes
+curl -fsSLo ~/.config/cliamp/themes/callie.toml https://raw.githubusercontent.com/greylocklabs/themes/main/ports/cliamp/callie.toml
+curl -fsSLo ~/.config/cliamp/themes/callie-light.toml https://raw.githubusercontent.com/greylocklabs/themes/main/ports/cliamp/callie-light.toml</code></pre>
+  <p>Then run <code>cliamp theme callie</code>.</p>
+</details>
+
+<details>
+  <summary>Codex and bat</summary>
+  <p>Both read TextMate themes. For Codex:</p>
+  <pre><code>mkdir -p ~/.codex/themes
+curl -fsSLo ~/.codex/themes/callie.tmTheme https://raw.githubusercontent.com/greylocklabs/themes/main/ports/tmtheme/callie.tmTheme
+curl -fsSLo ~/.codex/themes/callie-light.tmTheme https://raw.githubusercontent.com/greylocklabs/themes/main/ports/tmtheme/callie-light.tmTheme</code></pre>
+  <p>Then pick Callie in <code>/theme</code>. For bat, download the same files into
+    <code>$(bat --config-dir)/themes/</code>, run <code>bat cache --build</code>, and set
+    <code>--theme=callie</code>.</p>
+</details>
+
+<details>
+  <summary>rofi</summary>
+  <pre><code>mkdir -p ~/.local/share/rofi/themes
+curl -fsSLo ~/.local/share/rofi/themes/callie.rasi https://raw.githubusercontent.com/greylocklabs/themes/main/ports/rofi/callie.rasi
+curl -fsSLo ~/.local/share/rofi/themes/callie-light.rasi https://raw.githubusercontent.com/greylocklabs/themes/main/ports/rofi/callie-light.rasi</code></pre>
+  <p>Then pick Callie with <code>rofi-theme-selector</code>, or add
+    <code>@theme "callie"</code> to <code>config.rasi</code>.</p>
+</details>
+
+<details>
+  <summary>zathura</summary>
+  <pre><code>curl -fsSLo ~/.config/zathura/callie https://raw.githubusercontent.com/greylocklabs/themes/main/ports/zathura/callie</code></pre>
+  <p>Then add <code>include callie</code> to <code>zathurarc</code>. Ctrl+R recolors pages in
+    Callie for night reading.</p>
+</details>
+
+<details>
+  <summary>mako</summary>
+  <p>Merge <a href="https://raw.githubusercontent.com/greylocklabs/themes/main/ports/mako/callie">this file</a> into <code>~/.config/mako/config</code>: the
+    colors before the first section, and the urgency sections with the others.</p>
+</details>
+
+<details>
   <summary>The web</summary>
   <pre><code>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/greylocklabs/themes@main/ports/css/callie.css"&gt;</code></pre>
   <p>It sets <code>--callie-*</code> variables, light by default and dark when the system
