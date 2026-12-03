@@ -11,3 +11,9 @@ permissions:
 jobs:
   commitlint:
     uses: greylocklabs/.github/.github/workflows/commitlint.yml@v1
+
+  markdownlint:
+    uses: greylocklabs/.github/.github/workflows/markdownlint.yml@v1
+
+  oxlint:
+    uses: greylocklabs/.github/.github/workflows/oxlint.yml@v1

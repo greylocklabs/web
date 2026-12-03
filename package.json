@@ -1,12 +1,16 @@
 {
   "name": "greylocklabs-web",
   "private": true,
-  "description": "Tooling for the Greylock Labs website",
+  "description": "tooling for the greylock labs website",
   "scripts": {
-    "commitlint": "commitlint --edit"
+    "commitlint": "commitlint --edit",
+    "lint:md": "markdownlint-cli2",
+    "lint:js": "oxlint"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.0.0"
+    "@commitlint/config-conventional": "^21.0.0",
+    "markdownlint-cli2": "^0.23.1",
+    "oxlint": "^1.41.0"
   }
 }
