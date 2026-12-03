@@ -1,17 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="t">
   <title id="t">Jot</title>
   <defs>
-    <!-- matte pink, lighter at the top, as in Callie's logo -->
     <linearGradient id="body" x1="0" y1="0" x2="0.3" y2="1">
       <stop offset="0" stop-color="#f7aed0"/>
       <stop offset="1" stop-color="#d8639c"/>
     </linearGradient>
   </defs>
 
-  <!-- the pages, peeking out behind the cover -->
   <rect x="21.5" y="27.5" width="90" height="92" rx="21" fill="#f4bcd6"/>
 
-  <!-- the spiral binding: each wire loops over the top edge and tucks behind the cover -->
   <g fill="none" stroke="#a23f72" stroke-width="5" stroke-linecap="round">
     <path d="M34 26 Q34 12 40 30"/>
     <path d="M51.5 26 Q51.5 12 57.5 30"/>
@@ -39,7 +36,6 @@
     <ellipse cx="87" cy="89" rx="8.5" ry="5"/>
   </g>
 
-  <!-- happy closed eyes and a small smile -->
   <g fill="none" stroke="#3a1630" stroke-linecap="round">
     <path d="M43.5 80 Q50 71.5 56.5 80" stroke-width="4.5"/>
     <path d="M69.5 80 Q76 71.5 82.5 80" stroke-width="4.5"/>

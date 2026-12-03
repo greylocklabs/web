@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="t">
   <title id="t">Woodshed</title>
   <defs><linearGradient id="body" gradientUnits="userSpaceOnUse" x1="20" y1="24" x2="46.4" y2="110"><stop offset="0" stop-color="#f7aed0"/><stop offset="1" stop-color="#d8639c"/></linearGradient></defs>
-  <!-- a pink shed raised on a plum edge, its siding a staff with two beamed eighth notes -->
   <g transform="translate(0 -7.25)">
   <path d="M58 35 Q64 30 70 35 L104 63 Q108 66 108 72 V104 Q108 116 96 116 H32 Q20 116 20 104 V72 Q20 66 24 63 Z" fill="#a23f72"/>
   <path d="M58 29 Q64 24 70 29 L104 57 Q108 60 108 66 V98 Q108 110 96 110 H32 Q20 110 20 98 V66 Q20 60 24 57 Z" fill="url(#body)"/>
