@@ -11,6 +11,12 @@ h2 {
   gap: 1.5rem;
 }
 
+.chip {
+  border-radius: 4px;
+  background-color: #a64b7a;
+  padding: 2px;
+}
+
 .logo-card,
 .type-card,
 .palette,
@@ -204,4 +210,25 @@ h2 {
 .installs p,
 .installs ul {
   margin: 0.5rem 0;
+}
+
+.search {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-large);
+  background: var(--surface-alt);
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+}
+.search::placeholder {
+  color: var(--text-faint);
+}
+.search:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
 }
