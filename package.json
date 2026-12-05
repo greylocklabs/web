@@ -8,9 +8,9 @@
     "lint:js": "oxlint"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.0.0",
-    "markdownlint-cli2": "^0.23.1",
-    "oxlint": "^1.41.0"
+    "markdownlint-cli2": "^0.24.2",
+    "oxlint": "^1.96.0"
   }
 }
